@@ -1,0 +1,22 @@
+.mood-songs {
+    padding: 2rem 7rem;
+    color: aliceblue;
+    
+}
+
+.mood-songs h2 {
+    margin-bottom: 2rem;
+    
+}
+
+.mood-songs .songs {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    /* border: 0.5px solid aliceblue; */
+    align-items: center;
+    border-radius: 5px;
+    background-color: rgb(100, 100, 100);
+    margin-bottom: 10px;
+    padding: 2px 15px;
+}
